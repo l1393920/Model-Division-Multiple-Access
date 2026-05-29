@@ -12,7 +12,7 @@ The folders
 
 
 Other Instructions
-This is an example of uplink multi-user digital semantic communication system based on MDMA with 2 users and 5 users, respectively. 
+This is an example of uplink multi-user digital semantic communication system based on MDMA， including MDMA scheme with 2 users and 5 users. 
 
 Citation
 Please use the following BibTeX citation if you use this repository in your work:
